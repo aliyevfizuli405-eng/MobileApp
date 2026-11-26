@@ -1,4 +1,3 @@
-
 import { useEffect, useState } from "react";
 
 // Expo
@@ -24,8 +23,6 @@ import { LoginScreen } from "./src/screens/auth/Login/LoginScreen";
 import { OnboardingScreen } from "./src/screens/Onboarding/OnboardingScreen1";
 import { OnboardingScreen2 } from "./src/screens/Onboarding/OnboardingScreen2";
 import { SplashScreen } from "./src/screens/splashScreen/SplashScreen";
-;
-
 // Prevent Expo native splash from hiding automatically
 ExpoSplashScreen.preventAutoHideAsync().catch(() => {});
 
@@ -39,11 +36,12 @@ const RootStack = () => {
         headerShown: false,
       }}
     >
+      <Stack.Screen name="OtpScreen" component={OtpScreen} />
       <Stack.Screen name="Ob1" component={OnboardingScreen} />
-      <Stack.Screen name="Ob2" component={OnboardingScreen2}/>
+      <Stack.Screen name="Ob2" component={OnboardingScreen2} />
       <Stack.Screen name="Register" component={RegisterScreen} />
       <Stack.Screen name="SignUp" component={SignUpScreen} />
-      <Stack.Screen name="OtpScreen" component={OtpScreen} />
+
       <Stack.Screen name="Login" component={LoginScreen} />
     </Stack.Navigator>
   );

@@ -8,6 +8,7 @@ import {
 } from "react-native";
 import { Button } from "../../../components/Button/Button";
 import { useNavigation } from "@react-navigation/native";
+import { OTP } from "../../../components/OTP/OTP";
 
 export const OtpScreen = () => {
   const navigation=useNavigation()
@@ -29,15 +30,10 @@ export const OtpScreen = () => {
               Please enter the code we just sent to email example@gmail.com
             </Text>
           </View>
-          <View style={styles.otpInputContainer}>
-            <TextInput placeholder="-" style={styles.otpInput} />
-            <TextInput placeholder="-" style={styles.otpInput} />
-            <TextInput placeholder="-" style={styles.otpInput} />
-            <TextInput placeholder="-" style={styles.otpInput} />
-          </View>
+          <OTP count={4}/>
         </View>
         <View>
-          <Text style={[styles.verifyText,{marginTop:24}]}>Don't receive OTP?</Text>
+          <Text style={[styles.verifyText,{marginTop:48}]}>Don't receive OTP?</Text>
           <Text style={{fontSize:16,fontWeight:700,color:"#616161",textAlign:"center",marginTop:8}}>Resend code</Text>
         </View>
         <View style={{ paddingHorizontal: 16, paddingVertical: 44 }}>
@@ -66,6 +62,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 26.5,
     marginTop: 12.5,
     fontWeight: 300,
+    marginBottom:64
   },
   otpInputContainer: {
     display: "flex",
@@ -81,6 +78,6 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderRadius: 8,
     textAlign: "center",
-    fontSize: 25,
+    fontSize: 3,
   },
 });
