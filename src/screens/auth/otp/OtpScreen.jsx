@@ -6,12 +6,11 @@ import {
   StyleSheet,
   TextInput,
 } from "react-native";
-import { Button } from "../../../components/Button/Button";
-import { useNavigation } from "@react-navigation/native";
+import { CustomButton } from "../../../components/CustomButton/CustomButton";
 import { OTP } from "../../../components/OTP/OTP";
 
 export const OtpScreen = () => {
-  const navigation=useNavigation()
+  
   return (
     <>
       <View style={styles.container}>
@@ -37,7 +36,7 @@ export const OtpScreen = () => {
           <Text style={{fontSize:16,fontWeight:700,color:"#616161",textAlign:"center",marginTop:8}}>Resend code</Text>
         </View>
         <View style={{ paddingHorizontal: 16, paddingVertical: 44 }}>
-          <Button text="Verify" callback={()=>{navigation.navigate("Login")}}/>
+          <CustomButton text="Verify" callback={()=>{navigate("Login")}}/>
         </View>
       </View>
     </>

@@ -1,13 +1,13 @@
-import { Text, Pressable, StyleSheet,T} from "react-native";
-import { reng } from "../../constants/colors";
+import { Text, Pressable, StyleSheet,TouchableOpacity} from "react-native";
+import { colors } from "../../constants/colors";
 import { fonts } from "../../constants/fonts";
 
 
 
-export const Button = ({ text, style,callback}) => {
+export const CustomButton = ({ text, style,callback}) => {
   return (
     <>
-      <Pressable style={styles.button} onPress={callback}> 
+      <TouchableOpacity style={styles.button} onPress={callback}> 
         <Text
           style={{
             color: "#fff",
@@ -18,7 +18,7 @@ export const Button = ({ text, style,callback}) => {
         >
           {text}
         </Text>
-      </Pressable>
+      </TouchableOpacity>
     </>
   );
 };
@@ -26,7 +26,7 @@ export const Button = ({ text, style,callback}) => {
 const styles = StyleSheet.create({
   button: {
     width: "100%",
-    backgroundColor: reng.primaryColor,
+    backgroundColor: colors.primaryColor,
     paddingHorizontal: 20,
     paddingVertical: 14,
     borderRadius: 8,

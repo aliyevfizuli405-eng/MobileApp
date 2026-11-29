@@ -12,8 +12,8 @@ import {
 import { Input } from "../../../components/Input/Input";
 
 // Colors
-import { reng } from "../../../constants/colors";
-import { Button } from "../../../components/Button/Button";
+import { colors } from "../../../constants/colors";
+import {CustomButton} from "../../../components/CustomButton/CustomButton";
 
 // Images
 
@@ -85,7 +85,7 @@ const styles = StyleSheet.create({
   skip: {
     paddingVertical: 15,
     paddingRight: 16,
-    color: reng.secondaryColor,
+    color: colors.secondaryColor,
     fontSize: 18,
     fontWeight: 500,
   },
@@ -93,7 +93,7 @@ const styles = StyleSheet.create({
     fontSize: 32,
     fontWeight: 700,
     textAlign: "center",
-    color: reng.primaryText,
+    color: colors.primaryText,
   },
   loginText: {
     textAlign: "center",

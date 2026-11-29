@@ -5,7 +5,7 @@ export const SplashScreen = () => {
     <View style={styles.container}>
       <Image
         style={styles.splashLogo}
-        source={require("./../../assets/images/image.png")}
+        source={require("../../../assets/images/image.png")}
       />
     </View>
   );

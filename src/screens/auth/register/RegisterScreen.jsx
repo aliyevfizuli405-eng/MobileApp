@@ -3,23 +3,26 @@
 import { View,StyleSheet,Text,Pressable,TextInput,Image, } from "react-native"
 
 // React components
-import { Button } from "../../../components/Button/Button";
+import { CustomButton } from "../../../components/CustomButton/CustomButton";
 
+// Custom Hooks
+import { useAuthNavigator } from "../../../hooks/useAuthNavigator";
 
 import { fonts } from "../../../constants/fonts";
 
 import { SignUpScreen } from "../SignUp/SignUpScreen";
 
 //Color Values 
-import { reng } from "../../../constants/colors";
-import { useNavigation } from "@react-navigation/native";
+import { colors } from "../../../constants/colors";
+
 
 
 
 
 
 export const RegisterScreen = ()=>{
-  const navigation=useNavigation()
+  const {navigate,reset,goBack}=useAuthNavigator()
+  
     return(
         <View style={styles.container}>
                 <View style={styles.pageNav}>
@@ -80,7 +83,7 @@ export const RegisterScreen = ()=>{
                   </View>
                 </View>
                 <View style={{paddingHorizontal:16,marginTop:60,}}>
-                    <Pressable style={styles.button} onPress={()=>{navigation.navigate("SignUp")}}>
+                    <Pressable style={styles.button} onPress={()=>navigate("SignUp")}>
                             <Text
                               style={{
                                 color: "#fff",
@@ -112,7 +115,7 @@ const styles = StyleSheet.create({
     marginBottom: 20,
   },
   button: {
-    backgroundColor: reng.primaryColor,
+    backgroundColor: colors.primaryColor,
     paddingVertical: 12,
     paddingHorizontal: 24,
     borderRadius: 8,
@@ -129,7 +132,7 @@ const styles = StyleSheet.create({
     fontSize: 64,
   },
   skip: {
-    color: reng.secondaryColor,
+    color: colors.secondaryColor,
     fontSize: 18,
     fontWeight: 400,
     fontFamily:fonts.jakarta,

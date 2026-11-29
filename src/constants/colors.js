@@ -1,4 +1,4 @@
-export const reng = {
+export const colors = {
     primaryColor:"#F97316",
     secondaryColor:"#22C55E",
     primaryText:"#212121",

@@ -4,14 +4,17 @@ import { Text, View, StyleSheet, TextInput,Pressable } from "react-native";
 // React COmponents
 import { Input } from "../../../components/Input/Input";
 import { Email } from "../../../components/Email/Email";
-import { Button } from "../../../components/Button/Button";
+import { CustomButton } from "../../../components/CustomButton/CustomButton";
+
+// Custom Hooks
+import { useAuthNavigator } from "../../../hooks/useAuthNavigator";
 
 // Colors
-import { reng } from "../../../constants/colors";
-import { useNavigation } from "@react-navigation/native";
+import { colors } from "../../../constants/colors";
+
 
 export const SignUpScreen = () => {
-  const navigation=useNavigation()
+  const {navigate,reset,goBack}=useAuthNavigator()
   return (
     <>
       <View style={styles.container}>
@@ -54,7 +57,7 @@ export const SignUpScreen = () => {
               <Email info="Password" text="Enter Password" />
             </View>
             <View style={{ marginTop: 24 }}>
-              <Pressable style={styles.button} onPress={()=>{navigation.navigate("OtpScreen")}}>
+              <Pressable style={styles.button} onPress={()=>navigate("OtpScreen")}>
                             <Text
                               style={{
                                 color: "#fff",
@@ -89,7 +92,7 @@ const styles = StyleSheet.create({
     paddingVertical: 15,
   },
   skip: {
-    color: reng.secondaryColor,
+    color: colors.secondaryColor,
     fontWeight: 500,
     fontSize: 18,
   },
@@ -101,7 +104,7 @@ const styles = StyleSheet.create({
     textAlign: "center",
     fontWeight: 700,
     fontSize: 32,
-    color: reng.primaryText,
+    color: colors.primaryText,
     marginBottom: 64,
   },
   inputs: {
@@ -134,7 +137,7 @@ const styles = StyleSheet.create({
     marginRight: 4,
   },
   button: {
-    backgroundColor: reng.primaryColor,
+    backgroundColor: colors.primaryColor,
     paddingVertical: 12,
     paddingHorizontal: 24,
     borderRadius: 8,
