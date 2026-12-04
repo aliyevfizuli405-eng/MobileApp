@@ -9,11 +9,11 @@ import {
 } from "react-native";
 
 // Componenets
-import { Input } from "../../../components/Input/Input";
+import { Input } from "@components/Input/Input";
 
 // Colors
 import { colors } from "../../../constants/colors";
-import {CustomButton} from "../../../components/CustomButton/CustomButton";
+import {CustomButton} from "@components/CustomButton/CustomButton";
 
 // Images
 
@@ -33,7 +33,7 @@ export const LoginScreen = () => {
         <View style={styles.googleContainer}>
           <Pressable style={styles.googleButton}>
             <Image
-              source={require("../../../assets/images/google.png")}
+              source={require("@assets/images/google.png")}
               style={{ marginRight: "8" }}
             ></Image>
             <Text style={{ color: "#757575", fontWeight: 600, fontSize: 20 }}>
@@ -62,7 +62,7 @@ export const LoginScreen = () => {
           </View>
         </View>
         <View style={{paddingHorizontal:16,marginTop:48}}>
-            <Button text="Log in"/>
+            <CustomButton text="Log in"/>
         </View>
         <View style={{marginTop:24}}>
             <Text style={{textAlign:"center"}}>Don't have an account? Sign up</Text>

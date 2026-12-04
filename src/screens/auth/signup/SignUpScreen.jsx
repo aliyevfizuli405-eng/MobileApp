@@ -2,9 +2,9 @@
 import { Text, View, StyleSheet, TextInput,Pressable } from "react-native";
 
 // React COmponents
-import { Input } from "../../../components/Input/Input";
-import { Email } from "../../../components/Email/Email";
-import { CustomButton } from "../../../components/CustomButton/CustomButton";
+import { Input } from "@components/Input/Input";
+import { Email } from "@components/Email/Email";
+import { CustomButton } from "@components/CustomButton/CustomButton";
 
 // Custom Hooks
 import { useAuthNavigator } from "../../../hooks/useAuthNavigator";
@@ -46,7 +46,6 @@ export const SignUpScreen = () => {
                 />
               </View>
               <View style={{width:"73%"}}>
-                {" "}
                 <TextInput
                   style={[styles.emailInput, styles.numberInput]}
                   placeholder="Enter Phone Number"

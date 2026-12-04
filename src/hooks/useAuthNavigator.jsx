@@ -4,14 +4,14 @@ import { useState } from "react";
 
 // React Navigation
 
-export const useAuthNavigator = (screename) => {
+export const useAuthNavigator = (screenname) => {
   const navigation = useNavigation();
 
-  const navigate = () => navigation.navigate(screename);
+  const navigate = (screenname) => navigation.navigate(screenname);
   const reset = ()=>navigation.reset({
       index: 0,
       routes: [{ name: "Home" }],
     });
-  const goBack = () => navigation.goBack(screename);
+  const goBack = (screenname) => navigation.goBack(screenname);
   return {navigate,reset,goBack}
 };

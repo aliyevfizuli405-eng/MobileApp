@@ -1,3 +1,4 @@
+// React Native
 import {
   Text,
   Image,
@@ -6,11 +7,17 @@ import {
   StyleSheet,
   TextInput,
 } from "react-native";
-import { CustomButton } from "../../../components/CustomButton/CustomButton";
-import { OTP } from "../../../components/OTP/OTP";
+
+// Custom Components
+import { CustomButton } from "@components/CustomButton/CustomButton";
+import { OTP } from "@components/OTP/OTP";
+
+// Custom Hooks
+import { useAuthNavigator } from "../../../hooks/useAuthNavigator";
 
 export const OtpScreen = () => {
   
+  const {navigate} = useAuthNavigator()
   return (
     <>
       <View style={styles.container}>
@@ -20,7 +27,7 @@ export const OtpScreen = () => {
           >
             <Image
               style={{ marginTop: 16 }}
-              source={require("../../../assets/images/leftArrow.png")}
+              source={require("@assets/images/leftArrow.png")}
             />
           </View>
           <View>

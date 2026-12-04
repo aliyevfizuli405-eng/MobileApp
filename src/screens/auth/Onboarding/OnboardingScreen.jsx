@@ -1,30 +1,36 @@
 // Import Reacts
 import { useState } from "react";
 
-// React 
+// React Native 
 import { View, Text, Image, StyleSheet } from "react-native";
 
+// Constants
 import { colors } from "../../../constants/colors";
-import { CustomButton } from "../../../components/CustomButton/CustomButton";
+
+// Components
+import { CustomButton } from "@components/CustomButton/CustomButton";
+
+// Custom Hooks
+import { useAuthNavigator } from "../../../hooks/useAuthNavigator";
 
 
 export const OnboardingScreen = () => {
-
+  const {navigate}=useAuthNavigator()
   const screens = [
    {
     header:"Discover your next favourite restaurant",
     desc:"Find the best spots around you — from hidden gems to crowd favourites, all in one place.",
-    imageUrl:require("./../../../assets/images/onboard1.png")
+    imageUrl:require("@assets/images/onboard1.png")
    },
    {
     header:"Save the places you love",
     desc:"Create your own lists, organise favourites and revisit your best dining experiences anytime.",
-    imageUrl:require("./../../../assets/images/onboard2.png")
+    imageUrl:require("@assets/images/onboard2.png")
    },
    {
     header:"Share lists with friends & family",
     desc:"Plan meals together, share your favourite spots and discover what the people you trust recommend.",
-    imageUrl:require("./../../../assets/images/onboard3.png")
+    imageUrl:require("@assets/images/onboard3.png")
    }
   ];
   
@@ -71,7 +77,7 @@ const handleContinue = () => {
           </Text>
         </View>
         <View style={{ paddingHorizontal: 16, marginTop: 100 }}>
-          <CustomButton text="Continue" callback={() =>handleContinue() } />
+          <CustomButton text="Continue" callback={currentIndex==screens.length-1? ()=>navigate("Register") : ()=>handleContinue()} />
         </View>
       </View>
     </>

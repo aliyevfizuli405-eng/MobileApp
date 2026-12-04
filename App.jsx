@@ -18,7 +18,7 @@ import { SafeAreaProvider, SafeAreaView } from "react-native-safe-area-context";
 import { fontsToLoad } from "./src/constants/fonts";
 
 // Screens
-import { SplashScreen } from "./src/screens/auth/SplashScreen/SplashScreen";
+import { SplashScreen } from "./src/screens/auth/Splash/SplashScreen";
 // Prevent Expo native splash from hiding automatically
 ExpoSplashScreen.preventAutoHideAsync().catch(() => {});
 

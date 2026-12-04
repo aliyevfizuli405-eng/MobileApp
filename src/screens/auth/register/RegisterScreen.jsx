@@ -3,7 +3,7 @@
 import { View,StyleSheet,Text,Pressable,TextInput,Image, } from "react-native"
 
 // React components
-import { CustomButton } from "../../../components/CustomButton/CustomButton";
+import { CustomButton } from "@components/CustomButton/CustomButton";
 
 // Custom Hooks
 import { useAuthNavigator } from "../../../hooks/useAuthNavigator";
@@ -17,18 +17,14 @@ import { colors } from "../../../constants/colors";
 
 
 
-
-
-
 export const RegisterScreen = ()=>{
   const {navigate,reset,goBack}=useAuthNavigator()
-  
     return(
         <View style={styles.container}>
                 <View style={styles.pageNav}>
                   <Pressable>
                     <Image
-                      source={require("../../../assets/images/leftArrow.png")}
+                      source={require("@assets/images/leftArrow.png")}
                       style={styles.Arrow}
                     ></Image>
                   </Pressable>
@@ -44,7 +40,7 @@ export const RegisterScreen = ()=>{
                     marginBottom: 40,
                   }}
                 >
-                  <Image source={require("../../../assets/images/logo.png")}></Image>
+                  <Image source={require("@assets/images/logo.png")}></Image>
                   <Text
                     style={{
                       fontSize: 32,
@@ -59,7 +55,7 @@ export const RegisterScreen = ()=>{
                 </View>
                 <View style={styles.googleContainer}>
                 <Pressable style={styles.googleButton}>
-                  <Image source={require("../../../assets/images/google.png")} style={{marginRight:"8"}}></Image>
+                  <Image source={require("@assets//images/google.png")} style={{marginRight:"8"}}></Image>
                   <Text style={{color:"#757575",fontWeight:600,fontSize:20}}>Continue with Google</Text>
                 </Pressable>
                 </View>
@@ -78,7 +74,7 @@ export const RegisterScreen = ()=>{
                     <TextInput style={styles.emailInput} placeholder="example@gmail.com"/>
                   </View>
                   <View style={styles.conditions}>
-                    <Image source={require("../../../assets/images/checkBox.png")}/>
+                    <Image source={require("@assets/images/checkBox.png")}/>
                     <Text style={styles.conditionsText}>By continuing, you agree to our <Text style={styles.privacy}>Privacy Policy.</Text></Text>
                   </View>
                 </View>
