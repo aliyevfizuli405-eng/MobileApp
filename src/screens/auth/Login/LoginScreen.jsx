@@ -13,9 +13,14 @@ import { Input } from "@components/Input/Input";
 
 // Colors
 import { colors } from "../../../constants/colors";
-import {CustomButton} from "@components/CustomButton/CustomButton";
+import { CustomButton } from "@components/CustomButton/CustomButton";
 
 // Images
+
+// Custom Hooks
+import { useAuthNavigator } from "src/hooks/useAuthNavigator";
+
+
 
 export const LoginScreen = () => {
   return (
@@ -44,28 +49,27 @@ export const LoginScreen = () => {
         <View style={styles.lines}>
           <View style={styles.line}></View>
           <Text style={{ color: "#212121", fontWeight: 700, fontSize: 20 }}>
-            Or
           </Text>
           <View style={styles.line}></View>
         </View>
         <View style={styles.inputContainers}>
           <View>
-            <Text style={styles.email}>Email <Text style={{color:"#ec221f"}}>*</Text></Text>
+            <Text style={styles.email}>Email <Text style={{ color: "#ec221f" }}>*</Text></Text>
             <Input text="example@gmail.com" />
           </View>
           <View>
-            <Text style={styles.email}>Password <Text style={{color:"#ec221f"}}>*</Text></Text>
+            <Text style={styles.email}>Password <Text style={{ color: "#ec221f" }}>*</Text></Text>
             <Input text="Enter password" />
           </View>
-          <View style={{display:"flex",alignItems:"flex-end"}}>
+          <View style={{ display: "flex", alignItems: "flex-end" }}>
             <Text>Forgot password?</Text>
           </View>
         </View>
-        <View style={{paddingHorizontal:16,marginTop:48}}>
-            <CustomButton text="Log in"/>
+        <View style={{ paddingHorizontal: 16, marginTop: 48 }}>
+          <CustomButton text="Log in" />
         </View>
-        <View style={{marginTop:24}}>
-            <Text style={{textAlign:"center"}}>Don't have an account? Sign up</Text>
+        <View style={{ marginTop: 24 }}>
+          <Text style={{ textAlign: "center" }}>Don't have an account? Sign up</Text>
         </View>
       </View>
     </>
@@ -75,7 +79,7 @@ export const LoginScreen = () => {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor:"#fff"
+    backgroundColor: "#fff"
   },
   skipContainer: {
     display: "flex",
@@ -133,15 +137,15 @@ const styles = StyleSheet.create({
     width: 159,
     backgroundColor: "#e0e0e0",
   },
-  inputContainers:{
-    paddingHorizontal:24,
-    marginTop:17,
-    display:"flex",
-    gap:24
+  inputContainers: {
+    paddingHorizontal: 24,
+    marginTop: 17,
+    display: "flex",
+    gap: 24
   },
-   email:{
-    color:"#616161",
-    fontSize:18,
-    marginRight:4,
+  email: {
+    color: "#616161",
+    fontSize: 18,
+    marginRight: 4,
   },
 });

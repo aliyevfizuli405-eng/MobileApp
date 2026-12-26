@@ -33,6 +33,7 @@ const smallItems=[
     id: 2,
     icon: <Logout />,
     yazi: "Log out",
+    style:{color:"#EC221F"}
   },
 
 ]
@@ -63,13 +64,13 @@ export const ProfileScreen = () => {
   const { navigate } = useAuthNavigator();
   return (
     <>
-    <ScrollView style={{position:"relative"}}>
+    <ScrollView style={{position:"relative",backgroundColor:"#fff"}}>
       <View style={styles.container}>
         <View style={styles.profileContainer}>
           <Text style={styles.profileTitle}>Your Profile</Text>
           <Text style={styles.profileDesc}>
-            Your Profile Find your rewards and manage your account by logging in
-            or signing up Log in or sign up
+            Find your rewards and manage your account by logging in
+            or signing up
           </Text>
         </View>
         <View>
@@ -78,7 +79,7 @@ export const ProfileScreen = () => {
             callback={() => navigate("Register")}
           />
         </View>
-        <View style={{ marginTop: 24, display: "flex", gap: 24 }}>
+        <View style={{ marginTop: 24, display: "flex",gap:24}}>
           <ProfileRow
             text={"Refer a friend"}
             icon={<ReferFriend />}
@@ -96,7 +97,7 @@ export const ProfileScreen = () => {
         </View>
       </View>
       </ScrollView>
-        
+      <BottomPanel/>
     </>
   );
 };

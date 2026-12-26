@@ -1,8 +1,7 @@
 // React
 import { useEffect, useState } from "react";
-
-// Expo
 import { StatusBar } from "expo-status-bar";
+// Expo
 import { useFonts } from "expo-font";
 import * as ExpoSplashScreen from "expo-splash-screen";
 

@@ -14,6 +14,7 @@ export const BottomPanel = () => {
       <View style={styles.container}>
         <TouchableOpacity style={styles.item}>
           <HomeIcon />
+
         </TouchableOpacity>
 
         <TouchableOpacity style={styles.item}>
@@ -40,7 +41,7 @@ const styles = StyleSheet.create({
     right: 0,
     paddingHorizontal: 16,
     paddingBottom: 50,
-    backgroundColor: "#fff",
+    backgroundColor: "#fffff00",
     zIndex: 10,
   },
 
@@ -48,7 +49,7 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     justifyContent: "space-around",
     alignItems: "center",
-    backgroundColor: "#fff",
+    backgroundColor: "#ffffff20",
     borderWidth: 1,
     borderColor: colors.borderColor,
     paddingVertical: 20,

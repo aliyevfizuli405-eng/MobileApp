@@ -8,10 +8,10 @@ import { ProfileRow } from "@components/ProfileRow/ProfileRow";
 export const ProfileRows = ({ rows, header }) => {
   return(
   <>
-    <Text>{header}</Text>
+    <Text style={{marginBottom:8,color:colors.secondaryText}}>{header}</Text>
     <View style={styles.container}>
       {rows.map((_, i) => (
-        <ProfileRow key={i} icon={rows[i].icon} text={rows[i].yazi} isBorder={false} />
+        <ProfileRow key={i} icon={rows[i].icon} text={rows[i].yazi} isBorder={false}  stil={rows[i].style}/>
       ))}
     </View>
   </>);

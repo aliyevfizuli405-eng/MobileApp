@@ -17,10 +17,10 @@ export const RootNavigator = () => {
         headerShown: false,
       }}
     >
+       <Stack.Screen name="Register" component={RegisterScreen} />
       <Stack.Screen name="Profile" component={ProfileScreen}/>
       <Stack.Screen name="Home" component={HomeScreen}/>
       <Stack.Screen name="Onboard" component={OnboardingScreen} />
-      <Stack.Screen name="Register" component={RegisterScreen} />
       <Stack.Screen name="SignUp" component={SignUpScreen} />
       <Stack.Screen name="Login" component={LoginScreen} />
       <Stack.Screen name="OtpScreen" component={OtpScreen} />
